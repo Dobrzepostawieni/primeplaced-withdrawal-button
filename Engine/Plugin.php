@@ -40,12 +40,21 @@ final class Plugin {
     private Container $container;
 
     /**
+     * Whether a failing module stops the boot instead of being logged.
+     *
+     * @var bool
+     */
+    private bool $rethrow;
+
+    /**
      * Creates the plugin with its container.
      *
      * @param Container|null $container Optional container, for tests.
+     * @param bool|null      $rethrow   Rethrow module failures; WP_DEBUG when null.
      */
-    public function __construct( ?Container $container = null ) {
+    public function __construct( ?Container $container = null, ?bool $rethrow = null ) {
         $this->container = $container ?? new Container();
+        $this->rethrow = $rethrow ?? defined( 'WP_DEBUG' ) && WP_DEBUG;
     }
 
     /**
@@ -113,7 +122,7 @@ final class Plugin {
         try {
             $this->container->get( $module_class )->register();
         } catch ( Throwable $error ) {
-            if ( defined( 'WP_DEBUG' ) && WP_DEBUG ) {
+            if ( $this->rethrow ) {
                 throw $error;
             }
             // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log -- Boot failures must reach the server log.

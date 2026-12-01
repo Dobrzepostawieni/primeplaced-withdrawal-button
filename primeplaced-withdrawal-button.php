@@ -15,7 +15,7 @@
  * Requires at least: 6.4
  * Requires PHP:      8.1
  * Requires Plugins:  woocommerce
- * Version:           1.0.0
+ * Version:           1.0.1
  * Author:            Dobrzepostawieni
  * Author URI:        https://dobrzepostawieni.pl
  * License:           GPL-3.0-or-later
@@ -39,7 +39,7 @@ if ( function_exists( 'ppwb_fs' ) ) {
     }
     return;
 }
-define( 'PPWB_VERSION', '1.0.0' );
+define( 'PPWB_VERSION', '1.0.1' );
 define( 'PPWB_PLUGIN_ROOT', plugin_dir_path( __FILE__ ) );
 define( 'PPWB_PLUGIN_ABSOLUTE', __FILE__ );
 define( 'PPWB_API_NAMESPACE', 'ppwb/v1' );
@@ -87,7 +87,7 @@ if ( !function_exists( 'ppwb_fs' ) ) {
                     'contact' => false,
                     'support' => false,
                     'account' => true,
-                    'pricing' => false,
+                    'pricing' => true,
                 ),
                 'is_live'          => true,
             ) );

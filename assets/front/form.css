@@ -22,8 +22,6 @@
 
 .ppwb-field input,.ppwb-field textarea{min-height:44px;padding:.5rem .75rem;font:inherit}
 
-.ppwb-field input[type="file"]{color:inherit}
-
 .ppwb-field__hint{font-size:.875em}
 
 .ppwb-field--check label{display:flex;align-items:flex-start;gap:.5rem}
@@ -90,4 +88,4 @@
 
 .ppwb-field select,.ppwb-field input[type="text"],.ppwb-field input[type="email"]{width:100%;max-width:100%;min-height:44px;padding:.5rem .75rem;font:inherit;box-sizing:border-box}
 
-.ppwb-field input[type="file"]{padding:.5rem 0;min-height:auto}
+.ppwb-field input[type="file"]{color:inherit;padding:.5rem 0;min-height:auto}

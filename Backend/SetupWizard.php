@@ -50,20 +50,6 @@ final class SetupWizard implements Module {
 		add_action( 'admin_notices', array( $this, 'notice' ) );
 		add_action( 'admin_post_ppwb_setup', array( $this, 'save' ) );
 		add_action( 'admin_enqueue_scripts', array( $this, 'enqueue' ) );
-		add_filter( 'admin_title', array( $this, 'title' ) );
-	}
-
-	/**
-	 * Browser title for the hidden wizard page.
-	 *
-	 * @param string $title Admin title.
-	 * @return string
-	 */
-	public function title( string $title ): string {
-		// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only page check.
-		$page = isset( $_GET['page'] ) ? sanitize_key( wp_unslash( $_GET['page'] ) ) : '';
-
-		return self::SLUG === $page ? __( 'Returns setup', 'primeplaced-withdrawal-button' ) . ' ' . $title : $title;
 	}
 
 	/**
@@ -72,7 +58,22 @@ final class SetupWizard implements Module {
 	 * @return void
 	 */
 	public function add_page(): void {
-		add_submenu_page( '', __( 'Returns setup', 'primeplaced-withdrawal-button' ), '', Lifecycle::CAP_MANAGE_SETTINGS, self::SLUG, array( $this, 'render' ) );
+		$hook = add_submenu_page( '', __( 'Returns setup', 'primeplaced-withdrawal-button' ), '', Lifecycle::CAP_MANAGE_SETTINGS, self::SLUG, array( $this, 'render' ) );
+		if ( false !== $hook ) {
+			add_action( 'load-' . $hook, array( $this, 'set_title' ) );
+		}
+	}
+
+	/**
+	 * Gives the hidden page its title. WordPress finds titles through the menu,
+	 * so without this admin-header.php passes null to strip_tags() (deprecated
+	 * since PHP 8.1) and the browser tab has no page name.
+	 *
+	 * @return void
+	 */
+	public function set_title(): void {
+		global $title;
+		$title = __( 'Returns setup', 'primeplaced-withdrawal-button' ); // phpcs:ignore WordPress.WP.GlobalVariablesOverride.Prohibited -- The admin page title global is meant to be set by the page.
 	}
 
 	/**

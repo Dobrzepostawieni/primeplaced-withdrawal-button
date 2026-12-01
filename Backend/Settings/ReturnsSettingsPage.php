@@ -98,7 +98,7 @@ final class ReturnsSettingsPage extends WC_Settings_Page {
 	}
 
 	/**
-	 * The only place with the Pro offer: no "Upgrade" menu item.
+	 * What Pro adds, for shops without a license (next to Freemius' "Upgrade" menu item).
 	 *
 	 * @return bool
 	 */

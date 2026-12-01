@@ -3,8 +3,8 @@ Contributors: dobrzepostawieni
 Tags: withdrawal button, widerrufsbutton, returns, refund, right of withdrawal
 Requires at least: 6.4
 Requires PHP: 8.1
-Tested up to: 7.1
-Stable tag: 1.0.0
+Tested up to: 7.2
+Stable tag: 1.0.1
 License: GPL-3.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -162,6 +162,11 @@ Freemius privacy policy: https://freemius.com/privacy/
 The plugin stores the customer's name, email address, order number, returned products, the optional reason, the statement text with its date and time, a salted hash of the IP address (never the raw address) and, when the refund is made by bank transfer, the encrypted account number. This data stays in your WordPress database and in a protected folder on your server. It is included in the WordPress personal data export and erasure tools.
 
 == Changelog ==
+
+= 1.0.1 =
+
+* Tested with WordPress 7.2.
+* Fixed a PHP deprecation notice on the setup screen.
 
 = 1.0.0 =
 

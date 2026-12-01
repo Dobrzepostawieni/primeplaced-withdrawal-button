@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-3.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: PrimePlaced - Withdrawal Button & Refunds for WooCommerce 1.0.0\n"
+"Project-Id-Version: PrimePlaced - Withdrawal Button & Refunds for WooCommerce 1.0.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/primeplaced-withdrawal-button\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-20T17:55:19+00:00\n"
+"POT-Creation-Date: 2026-12-01T00:33:28+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: primeplaced-withdrawal-button\n"
@@ -824,7 +824,7 @@ msgid "Open the setup wizard"
 msgstr ""
 
 #: Backend/Settings/ReturnsSettingsPage.php:157
-#: Backend/SetupWizard.php:250
+#: Backend/SetupWizard.php:251
 msgid "Withdrawal period (days)"
 msgstr ""
 
@@ -873,12 +873,12 @@ msgid "Cost of sending the products back to the shop (Art. 34). It does not chan
 msgstr ""
 
 #: Backend/Settings/ReturnsSettingsPage.php:209
-#: Backend/SetupWizard.php:245
+#: Backend/SetupWizard.php:246
 msgid "The customer"
 msgstr ""
 
 #: Backend/Settings/ReturnsSettingsPage.php:210
-#: Backend/SetupWizard.php:246
+#: Backend/SetupWizard.php:247
 msgid "The shop"
 msgstr ""
 
@@ -1051,17 +1051,17 @@ msgid "Return address: company or name"
 msgstr ""
 
 #: Backend/Settings/ReturnsSettingsPage.php:364
-#: Backend/SetupWizard.php:231
+#: Backend/SetupWizard.php:232
 msgid "Street and number"
 msgstr ""
 
 #: Backend/Settings/ReturnsSettingsPage.php:370
-#: Backend/SetupWizard.php:233
+#: Backend/SetupWizard.php:234
 msgid "Postcode"
 msgstr ""
 
 #: Backend/Settings/ReturnsSettingsPage.php:377
-#: Backend/SetupWizard.php:234
+#: Backend/SetupWizard.php:235
 msgid "City"
 msgstr ""
 
@@ -1090,7 +1090,7 @@ msgid "Printed in the PDF confirmation."
 msgstr ""
 
 #: Backend/Settings/ReturnsSettingsPage.php:410
-#: Backend/SetupWizard.php:254
+#: Backend/SetupWizard.php:255
 msgid "Withdrawal button"
 msgstr ""
 
@@ -1099,17 +1099,17 @@ msgid "Show the button"
 msgstr ""
 
 #: Backend/Settings/ReturnsSettingsPage.php:417
-#: Backend/SetupWizard.php:258
+#: Backend/SetupWizard.php:259
 msgid "In the footer of every page"
 msgstr ""
 
 #: Backend/Settings/ReturnsSettingsPage.php:424
-#: Backend/SetupWizard.php:259
+#: Backend/SetupWizard.php:260
 msgid "Next to orders in My account"
 msgstr ""
 
 #: Backend/Settings/ReturnsSettingsPage.php:431
-#: Backend/SetupWizard.php:260
+#: Backend/SetupWizard.php:261
 msgid "In the \"Completed order\" email"
 msgstr ""
 
@@ -1155,7 +1155,7 @@ msgid "Request numbers"
 msgstr ""
 
 #: Backend/Settings/ReturnsSettingsPage.php:486
-#: Backend/SetupWizard.php:270
+#: Backend/SetupWizard.php:271
 msgid "Number format"
 msgstr ""
 
@@ -1255,99 +1255,99 @@ msgstr ""
 msgid "The tax ID (NIP) is empty, so the PDF confirmation shows no tax ID."
 msgstr ""
 
-#: Backend/SetupWizard.php:66
-#: Backend/SetupWizard.php:75
-#: Backend/SetupWizard.php:205
+#: Backend/SetupWizard.php:61
+#: Backend/SetupWizard.php:76
+#: Backend/SetupWizard.php:206
 msgid "Returns setup"
 msgstr ""
 
-#: Backend/SetupWizard.php:118
+#: Backend/SetupWizard.php:119
 msgid "Set up the return address, the withdrawal period and the button placement."
 msgstr ""
 
-#: Backend/SetupWizard.php:120
+#: Backend/SetupWizard.php:121
 msgid "Start setup"
 msgstr ""
 
-#: Backend/SetupWizard.php:122
+#: Backend/SetupWizard.php:123
 msgid "Skip"
 msgstr ""
 
-#: Backend/SetupWizard.php:143
+#: Backend/SetupWizard.php:144
 msgid "Customers will not get a return address. Fill in the return address."
 msgstr ""
 
-#: Backend/SetupWizard.php:145
+#: Backend/SetupWizard.php:146
 msgid "Open settings"
 msgstr ""
 
-#: Backend/SetupWizard.php:212
+#: Backend/SetupWizard.php:213
 msgid "Test email sent. Check the administrator mailbox."
 msgstr ""
 
-#: Backend/SetupWizard.php:212
+#: Backend/SetupWizard.php:213
 msgid "The test email could not be sent. Configure email delivery (for example an SMTP plugin)."
 msgstr ""
 
-#: Backend/SetupWizard.php:212
+#: Backend/SetupWizard.php:213
 msgid "Open diagnostics"
 msgstr ""
 
-#: Backend/SetupWizard.php:215
+#: Backend/SetupWizard.php:216
 msgid "Five things and you are ready. You can change everything later in WooCommerce > Settings > Returns."
 msgstr ""
 
-#: Backend/SetupWizard.php:218
+#: Backend/SetupWizard.php:219
 msgid "The site timezone is UTC. Statement times in emails and the PDF use the shop timezone, so set your city (for example Warsaw) in Settings > General."
 msgstr ""
 
-#: Backend/SetupWizard.php:219
+#: Backend/SetupWizard.php:220
 msgid "Open Settings > General"
 msgstr ""
 
-#: Backend/SetupWizard.php:227
+#: Backend/SetupWizard.php:228
 msgid "Return address"
 msgstr ""
 
-#: Backend/SetupWizard.php:230
+#: Backend/SetupWizard.php:231
 msgid "Company or name"
 msgstr ""
 
-#: Backend/SetupWizard.php:236
+#: Backend/SetupWizard.php:237
 msgid "Leave empty to use the store address from WooCommerce settings."
 msgstr ""
 
-#: Backend/SetupWizard.php:238
+#: Backend/SetupWizard.php:239
 msgid "The store address in WooCommerce > Settings > General is empty too. Customers would not get a return address."
 msgstr ""
 
-#: Backend/SetupWizard.php:243
+#: Backend/SetupWizard.php:244
 msgid "Who pays for return shipping"
 msgstr ""
 
-#: Backend/SetupWizard.php:266
+#: Backend/SetupWizard.php:267
 msgid "The law requires the button to be easy to find for the whole withdrawal period. Keep the footer button on unless your theme shows it elsewhere."
 msgstr ""
 
-#: Backend/SetupWizard.php:275
+#: Backend/SetupWizard.php:276
 msgid "Save and finish"
 msgstr ""
 
-#: Backend/SetupWizard.php:276
+#: Backend/SetupWizard.php:277
 msgid "Save and send a test email"
 msgstr ""
 
-#: Backend/SetupWizard.php:291
+#: Backend/SetupWizard.php:292
 msgid "You are not allowed to change these settings."
 msgstr ""
 
 #. translators: %s: plugin name.
-#: Backend/SetupWizard.php:321
+#: Backend/SetupWizard.php:322
 #, php-format
 msgid "%s: test email"
 msgstr ""
 
-#: Backend/SetupWizard.php:322
+#: Backend/SetupWizard.php:323
 msgid "Email delivery works. Withdrawal confirmations will be sent to customers in the same way."
 msgstr ""
 
@@ -1768,7 +1768,7 @@ msgid "Enter recipients (comma separated). Defaults to %s."
 msgstr ""
 
 #. translators: 1: plugin name, 2: module class name.
-#: Engine/Plugin.php:127
+#: Engine/Plugin.php:136
 #, php-format
 msgid "%1$s: module %2$s failed to start. Check the server error log."
 msgstr ""
